@@ -4,7 +4,7 @@
 
 **Многофункциональное мод-меню для браузерной версии SA:MP — `play.samp.directory`**
 
-![Status](https://img.shields.io/badge/Status-Archived-red?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Public-green?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Violentmonkey-8A2BE2?style=for-the-badge)
 ![Game](https://img.shields.io/badge/Game-SA:MP_Web-orange?style=for-the-badge)
 
